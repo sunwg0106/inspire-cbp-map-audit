@@ -1,0 +1,27 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite the archived software release; a manuscript describing the analysis is in preparation."
+title: "Analysis code for a construct-validity audit of threshold-defined physiological exposures in INSPIRE cardiopulmonary bypass MAP"
+abstract: "Code to derive a CPB cohort from INSPIRE v1.4.2, compute MAP time-weighted average and cumulative time below 55 mmHg, audit raw value spectra and threshold behaviour, and reproduce the reported analysis and figures."
+version: 1.0.0
+date-released: 2026-11-28
+license: MIT
+repository-code: "https://github.com/sunwg0106/inspire-cbp-map-audit"
+keywords:
+  - construct validity
+  - threshold-defined exposure
+  - data quality
+  - mean arterial pressure
+  - cardiopulmonary bypass
+  - INSPIRE
+  - reproducibility
+authors:
+  - family-names: "Sun"
+    given-names: "Weiguo"
+    affiliation: "Guangdong Women and Children Hospital"
+preferred-citation:
+  type: article
+  title: "A construct-validity audit of threshold-defined physiological exposures: the cardiopulmonary bypass mean arterial pressure case in a public perioperative database"
+  year: 2026
+  authors:
+    - family-names: "Sun"
+      given-names: "Weiguo"
